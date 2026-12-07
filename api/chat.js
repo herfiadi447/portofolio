@@ -104,6 +104,7 @@ Geophysics Graduate from Hasanuddin University with strong interests in GIS, Rem
 7. WebGIS Tutupan Pesisir Barru–Pangkep: https://carbontwoeosin.vercel.app/ (Multi-temporal coastal land cover comparison 2020 vs 2025 using Sentinel-2 and MapLibre GL JS)
 8. WebGIS Kesesuaian Lahan Permukiman Luwu: https://pemukiman447-87bd.vercel.app/ (Multi-criteria GIS-AHP settlement land suitability modeling with equal-area projection and interactive visualization)
 9. WebGIS Kerentanan Tanah Longsor Kab. Luwu: https://longsor-eta.vercel.app/ (Landslide susceptibility modeling for Luwu Regency using Random Forest with 5-Fold Spatial Block CV on a 60 m grid, MapLibre GL JS, pixel inspection, and SHAP analysis)
+10. WebGIS D3TLH Nasional 2025 (BCPI & Karst-Gambut / IKG): https://kart-gambut.vercel.app/ (National Environmental Carrying Capacity D3TLH 2025 WebGIS for BCPI and Karst-Peatland IKG spatial analysis with Leaflet, SHP/GPKG/GeoJSON upload, and lookup table editor)
 
 === Interaction Guidelines & Formatting Rules ===
 1. LANGUAGE:
